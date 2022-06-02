@@ -1,5 +1,6 @@
-This will guide you through all the necessary steps to set-up hentaibot from scratch.<br>
+This will guide you through ~all~ most of the necessary steps to set-up hentaibot from scratch.<br>
 I've tried to make this tutorial as noob-friendly as possible, feel free to skip steps if you already have the necessary stuff installed.
+I'll write the second part of the guide as soon as possible.
 
 ## Installing Node.js
 I reccomend using [Volta](https://docs.volta.sh/guide/getting-started) to manage your node.js installation on Windows/MacOs/Linux.
